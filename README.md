@@ -165,10 +165,12 @@ Consult [awesome-telco](https://github.com/ravens/awesome-telco) for more genera
 - [5GC build](https://github.com/H21lab/5GC_build) - Project to use OpenAPI generators to build code from 5GC_API.
 - [5g ldpc codes](https://github.com/xiaoshaoning/5g-ldpc) - 5g ldpc codes.
 - [5g-sharp-orchestrator](https://github.com/Ethon-Shield/5g-sharp-orchestrator) - tool that serves as a comprehensive wrapper for configuring, deploying and monitoring 5G open-source network components, simplifying the orchestration process.
+- [hicelltek-tac-python](https://github.com/tsebai/hicelltek-tac-python) - Zero-dependency Python client and offline 3GPP TS 23.003 IMEI Luhn and GSMA TS.06 Test-ME RBI validator for 4G/5G TAC radio capabilities.
 - [LoxiLB](https://github.com/loxilb-io/loxilb) - eBPF-based cloud native load balancer, designed for 5G workloads.
 - [MCC_MNC](https://github.com/P1sec/MCC_MNC) - Providing accurate JSON and Python dicts about the many public information available about MNO.
 - [MilenageTest](https://github.com/jimtangshfx/MilenageTest) - 3G/4G/5G authentication test troubleshooting tool.
 - [New Radio 5G Physical layer utilities](https://github.com/prtkmishra/New_Radio_5G_Utils) - This repository contains Physical layer utilities based on 3GPP specs for NR 5G.
+- [nr-prb-interference-visualizer](https://github.com/tsebai/nr-prb-interference-visualizer) - Browser-local 5G NR and 4G LTE uplink PRB interference heatmap and spectral profile analyzer across 25 to 273 PRBs.
 - [nrarfcn](https://github.com/blevic/nrarfcn) - A 5G NR-ARFCN calculator, as a Python package
 - [OpenAPI Dissector](https://github.com/telekom/OpenAPI-Dissector) - OpenAPI dissector for Wireshark to analyse and verify 5G core network traffic.
 - [OpenMobileNetworkToolkit (OMNT)](https://github.com/omnt/OpenMobileNetworkToolkit) - Toolkit for collecting mobile network signal characteristics, running network performance tests and providing deep insights into configurable settings for Android phones.
