@@ -47,6 +47,7 @@ Consult [awesome-telco](https://github.com/ravens/awesome-telco) for more genera
 - [pfm](https://github.com/arv-sajeev/pfm) - DPDK implementation of a prototype on gNB-CU-UP.
 - [srsRAN](https://github.com/srsran/srsRAN) - Open source SDR 4G/5G software suite from Software Radio Systems (SRS).
 - [UERANSIM](https://github.com/aligungr/UERANSIM) - Open source 5G UE and RAN (gNodeB) implementation. 
+- [vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu) - Cross-vendor zero-CUDA 5G NR GPU PHY engine in Rust and WGSL (Vulkan, Metal, DX12) with 3GPP TS 38.212 BG1/BG2 Layered QC-LDPC, Soft-Output MIMO (Slot-VAMP, Cholesky-EP, MMSE), DMRS Wiener-LMMSE ChEst, C ABI, Sionna 2.2 wrappers, and GNU Radio block.
 
 ## Core Network
 
